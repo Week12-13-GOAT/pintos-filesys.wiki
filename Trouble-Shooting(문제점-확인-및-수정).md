@@ -70,6 +70,20 @@ static void do_format(void) {
 </details>
 
 <details>
+<summary><h1> dir-mk-tree 실패 </h1>(2025-mm-dd)</summary>
+<div markdown="1">
+로직 상 문제가 없지만 출력이 close /0/2/0/3 이 나와야 하는데, close /0 으로만 나옴
+
+## 발생 이유
+parse_path에서 strtok_r을 사용하는데, 원본 문자열에 그대로 사용해서 잘리는 문제 발생
+
+## 해결 방법
+parse_path에는 복사한 문자열을 넘겨줌
+
+</div>
+</details>
+
+<details>
 <summary><h1> 복붙용 </h1>(2025-mm-dd)</summary>
 <div markdown="1">
 
