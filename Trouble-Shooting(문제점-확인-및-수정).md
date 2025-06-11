@@ -68,3 +68,10 @@ static void do_format(void) {
 
 </div>
 </details>
+
+<details>
+<summary><h1> 복붙용 </h1>(2025-mm-dd)</summary>
+<div markdown="1">
+
+</div>
+</details>
